@@ -1,0 +1,21 @@
+{
+  "name": "wafermap",
+  "version": "0.2.1",
+  "description": "Read-only Wafermap catalog in Claude: search pay-per-call x402 resources and third-party x402 services, with each one's price and input schema.",
+  "author": {
+    "name": "Wafermap",
+    "url": "https://wafermap.xyz"
+  },
+  "homepage": "https://wafermap.xyz/docs#claude-code",
+  "repository": "https://github.com/wafermap/wafermap-claude-plugin",
+  "privacyPolicyUrl": "https://wafermap.xyz/privacy",
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "catalog",
+    "mcp",
+    "agents",
+    "api-discovery",
+    "pricing"
+  ]
+}
